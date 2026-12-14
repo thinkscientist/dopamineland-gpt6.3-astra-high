@@ -2,6 +2,12 @@
 
 A Three.js playground built with Vite and Web Audio. The lettering and toys are custom geometry. No remote assets or API keys are required at runtime.
 
+[Play Dopamine Land](https://thinkscientist.github.io/dopamineland-gpt6.3-astra-high/)
+
+## Deployment
+
+Pushes to `main` trigger the [Pages workflow](https://github.com/thinkscientist/dopamineland-gpt6.3-astra-high/actions/workflows/pages.yml). It builds the site with Node.js 24 and publishes the contents of `dist/` to GitHub Pages. You can also run the workflow manually from the Actions tab.
+
 ## Run locally
 
 Use Node.js 22 or later. Run `npm ci` and then `npm run dev`. Open the URL Vite prints. Run `npm run build` for a static site in `dist/`, or `npm run preview` to serve that build.
